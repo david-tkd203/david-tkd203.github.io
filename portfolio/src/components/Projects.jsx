@@ -24,14 +24,14 @@ const projects = [
   },
   {
     id: 102,
-    title: 'Siyash Perfumería · E-Commerce & Retail',
+    title: 'Siyash Perfumería · E-Commerce Híbrido B2C/B2B',
     url: 'https://siyash.cl',
     image: '/projects/siyash_preview.png',
     badge: '● Live en Producción',
     isLive: true,
-    categories: ['En Producción (Live)'],
-    description: 'Plataforma web comercial y catálogo mayorista/detalle para importadora directa de perfumería exclusiva en Chile. Arquitectura frontend optimizada con Tailwind CSS, animaciones fluidas (GSAP / Lenis), catálogo dinámico de fragancias y flujo de conversión comercial automatizado.',
-    tags: ['E-Commerce', 'Tailwind CSS', 'GSAP / Lenis', 'Catálogo Digital', 'Chile']
+    categories: ['En Producción (Live)', 'Arquitectura & Backend'],
+    description: 'Plataforma e-commerce B2C/B2B con tienda pública y backoffice administrativo construida en Python (Flask Blueprints), MySQL 8.0 y Tailwind CSS. Incluye carga masiva Excel, sincronización de catálogos, materialización de precios para baja latencia y despliegue Zero-Downtime con Docker Swarm, Gunicorn y Traefik.',
+    tags: ['Python / Flask', 'MySQL 8.0', 'Docker Swarm', 'Traefik', 'Zero-Downtime', 'Tailwind CSS']
   },
   {
     id: 103,

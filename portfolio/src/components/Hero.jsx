@@ -38,7 +38,7 @@ export default function Hero() {
           <div className="hero-badge-wrapper">
             <span className="hero-status-pill">
               <span className="status-dot-pulse" />
-              Ingeniero Civil Informático · Consultor en Arquitectura &amp; Ciberseguridad
+              Ingeniero Civil Informático · SRE, Datos, Arquitectura &amp; Ciberseguridad
             </span>
           </div>
 
@@ -48,20 +48,20 @@ export default function Hero() {
           </h1>
 
           <h2 className="hero-tagline">
-            Arquitectura de Software, Backend de Misión Crítica &amp; Ciberseguridad
+            Gestión de Capacidad, SRE &amp; Datos, Arquitectura de Software y Ciberseguridad
           </h2>
 
           <p className="hero-sub">
-            Especialista en diseño de arquitecturas escalables bajo modelo C4, microservicios transaccionales con FastAPI y Django,
-            automatización inteligente de procesos corporativos (RPA) y seguridad de la información con cumplimiento normativo
-            (ISO 27001, Leyes 21.663, 21.719 y 19.799).
+            Especialista en ecosistemas de observabilidad, pipelines ETL multi-fuente e ingeniería de rendimiento en entornos críticos
+            financieros de alcance regional, junto con diseño de arquitecturas bajo modelo C4, automatización (RPA/OCR) y cumplimiento
+            en ciberseguridad (ISO 27001, Leyes 21.663, 21.719 y 19.799).
           </p>
 
           {/* Executive Pillars */}
           <div className="hero-pillars">
-            <span className="pillar-item"><FaServer size={12} className="pillar-icon" /> Arquitectura C4 &amp; Microservicios</span>
+            <span className="pillar-item"><FaServer size={12} className="pillar-icon" /> SRE, Observabilidad &amp; Datos</span>
             <span className="pillar-item"><FaShieldAlt size={12} className="pillar-icon" /> Ciberseguridad &amp; ISO 27001</span>
-            <span className="pillar-item"><FaCogs size={12} className="pillar-icon" /> RPA Empresarial &amp; Automatización</span>
+            <span className="pillar-item"><FaCogs size={12} className="pillar-icon" /> Arquitectura C4, RPA &amp; OCR</span>
             <span className="pillar-item"><FaAward size={12} className="pillar-icon" /> Google Cybersecurity Professional</span>
           </div>
 
@@ -88,12 +88,12 @@ export default function Hero() {
             <div className="metric-box">
               <div className="metric-num">15+</div>
               <div className="metric-label">Sistemas &amp; Flujos RPA</div>
-              <div className="metric-detail">En Producción (UC, IST, CCU)</div>
+              <div className="metric-detail">En Producción (Métrica, UC, IST)</div>
             </div>
             <div className="metric-box">
-              <div className="metric-num">25+</div>
+              <div className="metric-num">29+</div>
               <div className="metric-label">Certificaciones</div>
-              <div className="metric-detail">Google, Cisco, Rocketbot N1-N3</div>
+              <div className="metric-detail">Google, Nodo, Cisco, Rocketbot</div>
             </div>
             <div className="metric-box">
               <div className="metric-num">C4 / ISO</div>

@@ -4,9 +4,11 @@ import { FaArrowLeft, FaArrowRight } from 'react-icons/fa'
 const techLogos = {
   'Python': '/images/logo_python.png',
   'Django': '/images/logo_django.png',
-  'FastAPI': '',
+  'FastAPI': '/images/logo_apirest.png',
+  'Flask': '/images/logo_flask.png',
   'React': '/images/logo_react.png',
   'PostgreSQL': '/images/logo_postgres.png',
+  'MySQL': '/images/logo_mysql.png',
   'Docker': '/images/logo_docker.png',
   'Git': '/images/logo_git.png',
   'SQL Server': '/images/logo_sqlserver.png',
@@ -19,6 +21,7 @@ const techLogos = {
 }
 
 const companyLogos = {
+  'Métrica Global': '/jobs/logo_metrica.png',
   'Pontificia Universidad Católica de Chile': '/jobs/logo_ucatolica.png',
   'Instituto de Seguridad del Trabajo (IST)': '/jobs/logo_ist.png',
   'Automatiza Tech': '/jobs/logo_automatizatech.png',
@@ -27,6 +30,24 @@ const companyLogos = {
 }
 
 const experiences = [
+  {
+    id: 6,
+    title: 'Ingeniero de Gestión de Capacidad, SRE & Datos',
+    company: 'Métrica Global',
+    project: 'Cliente del Rubro Financiero-Bancario — Alcance Regional LATAM',
+    period: 'Ago 2026 - Presente',
+    location: 'Santiago, Chile',
+    tasks: [
+      'Diseño, optimización y mantenimiento de pipelines ETL concurrentes en Python (Pandas, SQLAlchemy, ThreadPoolExecutor) integrando múltiples fuentes de observabilidad y monitoreo de infraestructura',
+      'Estandarización de procesos de ingesta de datos idempotentes y resilientes en PostgreSQL mediante normalización de registros, control transaccional por lotes y cobertura con pruebas unitarias',
+      'Evolución de portales analíticos y dashboards ejecutivos de capacidad en Streamlit y PostgreSQL para seguimiento de indicadores operativos, SLA y tendencias de consumo',
+      'Integración de analítica predictiva para proyección de demanda de recursos y detección temprana de riesgos de saturación en entornos de alta criticidad',
+      'Automatización de extracción documental masiva mediante Python, OCR y visión computacional (PyMuPDF, OpenCV, PyTesseract) para consolidar indicadores operativos en modelos relacionales',
+      'Análisis de pruebas de carga y rendimiento (Locust, Playwright y herramientas APM) para diagnóstico de cuellos de botella, mejoras de hasta -31% en tiempos P95 y reportería ejecutiva',
+      'Desarrollo de motores automatizados de reportería corporativa (Excel con openpyxl y documentación técnica estructurada en LaTeX) bajo estrictos estándares de seguridad y confidencialidad'
+    ],
+    tech: ['Python', 'PostgreSQL', 'Pandas', 'Streamlit', 'Docker', 'Locust', 'Playwright', 'Git']
+  },
   {
     id: 5,
     title: 'Consultor Senior de Arquitectura y Ciberseguridad',
@@ -45,6 +66,21 @@ const experiences = [
       'Coordinación técnica con VRID para despliegue en infraestructura institucional'
     ],
     tech: ['FastAPI', 'React', 'PostgreSQL', 'Docker', 'Python', 'Git']
+  },
+  {
+    id: 7,
+    title: 'Desarrollador Full-Stack & DevOps (Independiente)',
+    company: 'Siyash Perfumería',
+    project: 'Plataforma E-Commerce Híbrida B2C/B2B — siyash.cl',
+    period: 'Ago 2026 - Nov 2026',
+    location: 'Santiago, Chile',
+    tasks: [
+      'Desarrollo integral en Python (Flask), MySQL 8.0, Tailwind CSS y JavaScript, liderando la refactorización desde un monolito hacia una arquitectura modular basada en App Factory y Flask Blueprints',
+      'Implementación de backoffice administrativo con carga masiva por Excel, auto-clasificación de catálogo, gestión de inventario/márgenes y sincronización de precios contra tiendas externas',
+      'Optimización de consultas mediante materialización de catálogo/precios e índices compuestos para acelerar la tienda pública, sumando analítica dinámica de productos más vistos',
+      'Infraestructura de despliegue Zero-Downtime en VPS con Docker Swarm, Dokploy, Gunicorn y Traefik con políticas start-first, healthchecks y rollback automático'
+    ],
+    tech: ['Python', 'Flask', 'MySQL', 'Docker', 'Git']
   },
   {
     id: 3,
@@ -196,23 +232,31 @@ export default function Experience() {
               paddingBottom: '1rem',
               borderBottom: '1px solid var(--border)'
             }}>
-              <div style={{ display: 'flex', gap: '0.75rem', alignItems: 'flex-start' }}>
+              <div style={{ display: 'flex', gap: '0.85rem', alignItems: 'center', flexWrap: 'wrap' }}>
                 {companyLogos[exp.company] && (
-                  <img
-                    src={companyLogos[exp.company]}
-                    alt={exp.company}
-                    style={{
-                      width: '40px',
-                      height: '40px',
-                      objectFit: 'contain',
-                      borderRadius: '8px',
-                      background: 'rgba(255,255,255,0.04)',
-                      padding: '4px',
-                      border: '1px solid var(--border)',
-                      flexShrink: 0,
-                      marginTop: '2px'
-                    }}
-                  />
+                  <div style={{
+                    height: '44px',
+                    maxWidth: '136px',
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    borderRadius: '8px',
+                    background: 'rgba(255,255,255,0.05)',
+                    padding: '6px 10px',
+                    border: '1px solid var(--border)',
+                    flexShrink: 0
+                  }}>
+                    <img
+                      src={companyLogos[exp.company]}
+                      alt={exp.company}
+                      style={{
+                        maxHeight: '100%',
+                        maxWidth: '100%',
+                        width: 'auto',
+                        objectFit: 'contain'
+                      }}
+                    />
+                  </div>
                 )}
                 <div>
                   <h3 style={{

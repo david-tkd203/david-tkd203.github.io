@@ -11,7 +11,8 @@ const instLogos = {
   'Manpower': '/education/logo_manpower.png',
   'Conecta Empleo': '/education/logo_conectaempleo.png',
   'Cisco Networking Academy': '/images/introduction-to-cybersecurity.png',
-  'Google': '/education/logo_google.svg'
+  'Google': '/education/logo_google.svg',
+  'Nodo · Desafío Latam': '/education/logo_nodo.svg'
 }
 
 const education = [
@@ -39,20 +40,36 @@ const education = [
   },
   {
     id: 4,
+    degree: 'Certificado Profesional Google Project Management',
+    institution: 'Google',
+    year: '2026',
+    status: 'En Progreso',
+    url: 'https://www.coursera.org/specializations/google-project-management'
+  },
+  {
+    id: 5,
+    degree: 'Transformación Digital con IA y Automatización (150 hrs)',
+    institution: 'Nodo · Desafío Latam',
+    year: '2026',
+    status: 'Completado',
+    url: '/certificates/certificados_nodo/nodo-transformacion-digital-ia-automatizacion-2026.png'
+  },
+  {
+    id: 6,
     degree: 'Desarrollador Fullstack',
     institution: 'Coder House',
     year: '',
     status: 'En Progreso'
   },
   {
-    id: 5,
+    id: 7,
     degree: 'Diplomado en Desarrollo Web',
     institution: 'Inst. Profesional AIEP',
     year: '2023',
     status: 'Completado'
   },
   {
-    id: 6,
+    id: 8,
     degree: 'Liderazgo y Emprendimiento',
     institution: 'Universidad Mayor',
     year: '2020',
@@ -64,7 +81,8 @@ const filterCategories = [
   'Todas',
   'Ciberseguridad',
   'Google',
-  'RPA & Automatización',
+  'Nodo',
+  'IA, RPA & Automatización',
   'Desarrollo Web',
   'Gestión & Datos'
 ]
@@ -139,15 +157,45 @@ const certifications = [
     title: 'Accelerate Your Job Search with AI',
     institution: 'Google',
     url: '/certificates/certificados_google/Coursera accelerate your job search with AI.pdf',
-    categories: ['Google', 'Gestión & Datos'],
+    categories: ['Google', 'IA, RPA & Automatización', 'Gestión & Datos'],
     date: 'Oct 2026'
   },
+  // --- CARRERA GOOGLE PROJECT MANAGEMENT ---
   {
     title: 'Foundations of Project Management',
     institution: 'Google',
     url: '/certificates/certificados_google/Coursera foundations of Project Management.pdf',
     categories: ['Google', 'Gestión & Datos'],
     date: 'Oct 2026'
+  },
+  {
+    title: 'Project Initiation: Starting a Successful Project',
+    institution: 'Google',
+    url: '/certificates/certificados_google/Coursera project initiation starting a successful project.pdf',
+    categories: ['Google', 'Gestión & Datos'],
+    date: 'Nov 2026'
+  },
+  {
+    title: 'Project Planning: Putting It All Together',
+    institution: 'Google',
+    url: '/certificates/certificados_google/Coursera project planning putting it all together.pdf',
+    categories: ['Google', 'Gestión & Datos'],
+    date: 'Nov 2026'
+  },
+  // --- NODO · ACADEMIA DESAFÍO LATAM (BECAS NODO / ACCENTURE / GLOBANT / MERCADO LIBRE) ---
+  {
+    title: 'Especialidad Ciberseguridad (36 hrs)',
+    institution: 'Nodo · Desafío Latam',
+    url: '/certificates/certificados_nodo/nodo-especialidad-ciberseguridad-2026.png',
+    categories: ['Ciberseguridad', 'Nodo'],
+    date: 'Nov 2026'
+  },
+  {
+    title: 'Transformación Digital con IA y Automatización (150 hrs)',
+    institution: 'Nodo · Desafío Latam',
+    url: '/certificates/certificados_nodo/nodo-transformacion-digital-ia-automatizacion-2026.png',
+    categories: ['IA, RPA & Automatización', 'Nodo', 'Gestión & Datos'],
+    date: 'Sep 2026'
   },
   // --- OTRAS CERTIFICACIONES DE CIBERSEGURIDAD ---
   {
@@ -169,21 +217,21 @@ const certifications = [
     title: 'Rocketbot Framework N1',
     institution: 'RocketBot',
     url: 'https://certificate.rocketbot.co/badges/25e6b377-0555-a869-e4d4-b2c3c6844ad3',
-    categories: ['RPA & Automatización'],
+    categories: ['IA, RPA & Automatización'],
     date: ''
   },
   {
     title: 'Rocketbot Framework N2',
     institution: 'RocketBot',
     url: 'https://certificate.rocketbot.co/badges/3f02ca03-c200-7422-dd10-09d91bc2ebd6',
-    categories: ['RPA & Automatización'],
+    categories: ['IA, RPA & Automatización'],
     date: ''
   },
   {
     title: 'Rocketbot Framework N3',
     institution: 'RocketBot',
     url: 'https://certificate.rocketbot.co/badges/0c5eddad-2418-4e7e-6a25-d502e992ce58',
-    categories: ['RPA & Automatización'],
+    categories: ['IA, RPA & Automatización'],
     date: ''
   },
   // --- DESARROLLO WEB & FRONTEND ---
@@ -352,7 +400,7 @@ export default function Education() {
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginTop: 'auto' }}>
                   {edu.year && <span style={{ fontSize: '0.7rem', color: 'var(--fg-muted)' }}>{edu.year}</span>}
                   <span className="badge" style={{ fontSize: '0.6rem' }}>
-                    {isClickable ? 'Completado ↗' : edu.status}
+                    {isClickable ? `${edu.status} ↗` : edu.status}
                   </span>
                 </div>
               </CardTag>

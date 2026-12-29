@@ -17,23 +17,23 @@ const primarySkills = [
 const competencies = [
   {
     icon: FaServer,
-    title: 'Arquitectura & Backend Crítico',
-    desc: 'Diseño bajo modelo C4, microservicios en FastAPI y Django, transacciones atómicas, multi-tenancy y despliegue contenedorizado con Docker.'
+    title: 'SRE, Capacidad & Backend Crítico',
+    desc: 'Pipelines ETL concurrentes en Python, observabilidad y pruebas de carga (Locust/Playwright), arquitecturas bajo modelo C4 con FastAPI/Django y despliegues Zero-Downtime en Docker.'
   },
   {
     icon: FaShieldAlt,
     title: 'Ciberseguridad & Compliance',
-    desc: 'Certificación Profesional Google Cybersecurity, gestión de riesgos ISO 27001, firma digital (Ley 19.799) y marcos regulatorios (Leyes 21.663 y 21.719).'
+    desc: 'Certificación Profesional Google Cybersecurity y especialidad Nodo, gestión de riesgos ISO 27001, firma digital (Ley 19.799) y marcos regulatorios (Leyes 21.663 y 21.719).'
   },
   {
     icon: FaRobot,
-    title: 'Automatización Empresarial (RPA)',
-    desc: 'Certificado Rocketbot N1, N2 y N3, Power Automate, web scraping con XPath dinámicos e integración con ERPs (SQL Server, Odoo).'
+    title: 'Automatización Empresarial (RPA & IA)',
+    desc: 'Certificado Rocketbot N1, N2 y N3, Transformación Digital con IA (150 hrs), Power Automate, OCR/visión computacional con Python e integración con ERPs.'
   },
   {
     icon: FaBrain,
-    title: 'Inteligencia de Datos & ML',
-    desc: 'Pipelines ETL con Pandas, modelos predictivos y visión computacional (tesis de grado con Kinect v2, MediaPipe y clasificación ML).'
+    title: 'Ingeniería de Datos & Analítica Predictiva',
+    desc: 'Modelamiento relacional en PostgreSQL, tableros ejecutivos en Streamlit, analítica con Pandas, proyección de demanda y visión computacional (tesis con Kinect v2 y ML).'
   }
 ]
 
@@ -43,26 +43,28 @@ export default function About() {
       <div className="container">
         <h2 className="section-title">Perfil Profesional</h2>
         <p className="section-sub">
-          Ingeniería de software con foco en robustez arquitectónica, seguridad por diseño y automatización operativa
+          Ingeniería de software, SRE y datos con foco en observabilidad, seguridad por diseño y automatización operativa
         </p>
 
         <div className="grid-2" style={{ gap: '3rem', alignItems: 'start' }}>
           <div>
             <p style={{ fontSize: '0.95rem', color: 'var(--fg-secondary, #cbd5e1)', lineHeight: '1.8', marginBottom: '1.25rem' }}>
               Soy <strong>Ingeniero Civil Informático</strong> y Licenciado en Ciencias de la Ingeniería de la Universidad Finis Terrae.
-              Mi trabajo se centra en el diseño de <strong>arquitecturas de software confiables</strong>, el desarrollo de
-              servicios backend de alto rendimiento y la implementación de marcos rigurosos de <strong>ciberseguridad y cumplimiento normativo</strong>.
+              Mi trabajo combina <strong>Ingeniería de Capacidad, SRE y Datos</strong> con el diseño de arquitecturas de software confiables,
+              backend de alto rendimiento y marcos rigurosos de <strong>ciberseguridad y cumplimiento normativo</strong>.
             </p>
 
             <p style={{ fontSize: '0.92rem', color: 'var(--fg-muted)', lineHeight: '1.8', marginBottom: '1.25rem' }}>
-              Actualmente me desempeño como <strong>Consultor Senior de Arquitectura y Ciberseguridad para la Pontificia Universidad Católica de Chile</strong> en
-              el proyecto <em>VINCULOsync</em> (plataforma Legal-Tech adjudicada por la DAE con co-evaluación VRID), estructurando microservicios en FastAPI,
-              firma digital institucional y gobernanza de datos bajo las Leyes 21.663 y 21.719.
+              Actualmente me desempeño en <strong>Métrica Global</strong> como <strong>Ingeniero de Gestión de Capacidad, SRE &amp; Datos</strong> para un
+              cliente del rubro financiero-bancario de alcance regional en Latinoamérica, desarrollando pipelines ETL multi-fuente en Python,
+              analítica predictiva en PostgreSQL/Streamlit, automatización documental con OCR e ingeniería de rendimiento y pruebas de carga.
             </p>
 
             <p style={{ fontSize: '0.92rem', color: 'var(--fg-muted)', lineHeight: '1.8', marginBottom: '2rem' }}>
-              En mi trayectoria en el <strong>Instituto de Seguridad del Trabajo (IST)</strong> y consultoras como <strong>Seidor y Automatiza Tech</strong>,
-              lideré desarrollos con Django transaccional, diagramación causal automatizada y soluciones RPA masivas en banca, salud y hotelería.
+              En paralelo, soy <strong>Consultor Senior de Arquitectura y Ciberseguridad para la Pontificia Universidad Católica de Chile</strong> en{' '}
+              <em>VINCULOsync</em> (Legal-Tech adjudicado por DAE/VRID), y cuento con experiencia previa en el{' '}
+              <strong>Instituto de Seguridad del Trabajo (IST)</strong>, <strong>Seidor</strong> y <strong>Automatiza Tech</strong> liderando
+              soluciones backend con Django y automatización RPA a gran escala.
             </p>
 
             <h3 style={{
