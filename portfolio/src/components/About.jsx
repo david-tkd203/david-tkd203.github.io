@@ -55,9 +55,10 @@ export default function About() {
             </p>
 
             <p style={{ fontSize: '0.92rem', color: 'var(--fg-muted)', lineHeight: '1.8', marginBottom: '1.25rem' }}>
-              Actualmente me desempeño en <strong>Métrica Global</strong> como <strong>Ingeniero de Gestión de Capacidad, SRE &amp; Datos</strong> para un
-              cliente del rubro financiero-bancario de alcance regional en Latinoamérica, desarrollando pipelines ETL multi-fuente en Python,
-              analítica predictiva en PostgreSQL/Streamlit, automatización documental con OCR e ingeniería de rendimiento y pruebas de carga.
+              Actualmente me desempeño en <strong>Métrica Global</strong> como <strong>Consultor Senior RPA</strong> para un
+              cliente del rubro financiero-bancario de alcance regional en Latinoamérica, abarcando desarrollo de software, automatización
+              avanzada (Python/OCR), pipelines ETL multi-fuente, analítica predictiva en PostgreSQL/Streamlit, gestión de capacidad/SRE e
+              ingeniería de rendimiento y pruebas de carga.
             </p>
 
             <p style={{ fontSize: '0.92rem', color: 'var(--fg-muted)', lineHeight: '1.8', marginBottom: '2rem' }}>

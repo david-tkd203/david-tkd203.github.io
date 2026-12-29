@@ -38,7 +38,7 @@ export default function Hero() {
           <div className="hero-badge-wrapper">
             <span className="hero-status-pill">
               <span className="status-dot-pulse" />
-              Ingeniero Civil Informático · SRE, Datos, Arquitectura &amp; Ciberseguridad
+              Ingeniero Civil Informático · Consultor Senior RPA, Software, SRE &amp; Ciberseguridad
             </span>
           </div>
 
@@ -48,7 +48,7 @@ export default function Hero() {
           </h1>
 
           <h2 className="hero-tagline">
-            Gestión de Capacidad, SRE &amp; Datos, Arquitectura de Software y Ciberseguridad
+            Consultoría Senior RPA, Desarrollo de Software, SRE &amp; Datos y Ciberseguridad
           </h2>
 
           <p className="hero-sub">
@@ -91,9 +91,9 @@ export default function Hero() {
               <div className="metric-detail">En Producción (Métrica, UC, IST)</div>
             </div>
             <div className="metric-box">
-              <div className="metric-num">29+</div>
+              <div className="metric-num">30+</div>
               <div className="metric-label">Certificaciones</div>
-              <div className="metric-detail">Google, Nodo, Cisco, Rocketbot</div>
+              <div className="metric-detail">Google, Nodo, Talento Digital, Cisco</div>
             </div>
             <div className="metric-box">
               <div className="metric-num">C4 / ISO</div>

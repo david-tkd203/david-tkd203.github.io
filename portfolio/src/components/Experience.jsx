@@ -32,9 +32,9 @@ const companyLogos = {
 const experiences = [
   {
     id: 6,
-    title: 'Ingeniero de Gestión de Capacidad, SRE & Datos',
+    title: 'Consultor Senior RPA',
     company: 'Métrica Global',
-    project: 'Cliente del Rubro Financiero-Bancario — Alcance Regional LATAM',
+    project: 'Cliente del Rubro Financiero-Bancario — Desarrollo de Software, Automatización, SRE & Datos (LATAM)',
     period: 'Ago 2026 - Presente',
     location: 'Santiago, Chile',
     tasks: [

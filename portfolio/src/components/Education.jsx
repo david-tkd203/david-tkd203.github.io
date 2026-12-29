@@ -12,7 +12,8 @@ const instLogos = {
   'Conecta Empleo': '/education/logo_conectaempleo.png',
   'Cisco Networking Academy': '/images/introduction-to-cybersecurity.png',
   'Google': '/education/logo_google.svg',
-  'Nodo · Desafío Latam': '/education/logo_nodo.svg'
+  'Nodo · Desafío Latam': '/education/logo_nodo.svg',
+  'Talento Digital para Chile': '/education/logo_talento_digital.png'
 }
 
 const education = [
@@ -53,6 +54,14 @@ const education = [
     year: '2026',
     status: 'Completado',
     url: '/certificates/certificados_nodo/nodo-transformacion-digital-ia-automatizacion-2026.png'
+  },
+  {
+    id: 9,
+    degree: 'Bootcamp Full Stack JavaScript Trainee',
+    institution: 'Talento Digital para Chile',
+    year: '2026',
+    status: 'Completado',
+    url: 'https://www.acreditta.com/credential/1ce28e9f-6be9-41e5-a19a-316d2edbb763'
   },
   {
     id: 6,
@@ -235,6 +244,13 @@ const certifications = [
     date: ''
   },
   // --- DESARROLLO WEB & FRONTEND ---
+  {
+    title: 'Bootcamp Desarrollo de Aplicaciones Full Stack JavaScript Trainee',
+    institution: 'Talento Digital para Chile',
+    url: 'https://www.acreditta.com/credential/1ce28e9f-6be9-41e5-a19a-316d2edbb763',
+    categories: ['Desarrollo Web'],
+    date: 'Nov 2026'
+  },
   {
     title: 'React JS',
     institution: 'Coder House',
