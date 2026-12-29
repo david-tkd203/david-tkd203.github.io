@@ -44584,7 +44584,7 @@ function Hero() {
 							className: "hero-badge-wrapper",
 							children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
 								className: "hero-status-pill",
-								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "status-dot-pulse" }), "Ingeniero Civil Informático · Consultor en Arquitectura & Ciberseguridad"]
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "status-dot-pulse" }), "Ingeniero Civil Informático · SRE, Datos, Arquitectura & Ciberseguridad"]
 							})
 						}),
 						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("h1", {
@@ -44596,11 +44596,11 @@ function Hero() {
 						}),
 						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", {
 							className: "hero-tagline",
-							children: "Arquitectura de Software, Backend de Misión Crítica & Ciberseguridad"
+							children: "Gestión de Capacidad, SRE & Datos, Arquitectura de Software y Ciberseguridad"
 						}),
 						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 							className: "hero-sub",
-							children: "Especialista en diseño de arquitecturas escalables bajo modelo C4, microservicios transaccionales con FastAPI y Django, automatización inteligente de procesos corporativos (RPA) y seguridad de la información con cumplimiento normativo (ISO 27001, Leyes 21.663, 21.719 y 19.799)."
+							children: "Especialista en ecosistemas de observabilidad, pipelines ETL multi-fuente e ingeniería de rendimiento en entornos críticos financieros de alcance regional, junto con diseño de arquitecturas bajo modelo C4, automatización (RPA/OCR) y cumplimiento en ciberseguridad (ISO 27001, Leyes 21.663, 21.719 y 19.799)."
 						}),
 						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 							className: "hero-pillars",
@@ -44610,7 +44610,7 @@ function Hero() {
 									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(FaServer, {
 										size: 12,
 										className: "pillar-icon"
-									}), " Arquitectura C4 & Microservicios"]
+									}), " SRE, Observabilidad & Datos"]
 								}),
 								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
 									className: "pillar-item",
@@ -44624,7 +44624,7 @@ function Hero() {
 									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(FaCogs, {
 										size: 12,
 										className: "pillar-icon"
-									}), " RPA Empresarial & Automatización"]
+									}), " Arquitectura C4, RPA & OCR"]
 								}),
 								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
 									className: "pillar-item",
@@ -44690,7 +44690,7 @@ function Hero() {
 										}),
 										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
 											className: "metric-detail",
-											children: "En Producción (UC, IST, CCU)"
+											children: "En Producción (Métrica, UC, IST)"
 										})
 									]
 								}),
@@ -44699,7 +44699,7 @@ function Hero() {
 									children: [
 										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
 											className: "metric-num",
-											children: "25+"
+											children: "29+"
 										}),
 										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
 											className: "metric-label",
@@ -44707,7 +44707,7 @@ function Hero() {
 										}),
 										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
 											className: "metric-detail",
-											children: "Google, Cisco, Rocketbot N1-N3"
+											children: "Google, Nodo, Cisco, Rocketbot"
 										})
 									]
 								}),
@@ -44926,23 +44926,23 @@ var primarySkills = [
 var competencies = [
 	{
 		icon: FaServer,
-		title: "Arquitectura & Backend Crítico",
-		desc: "Diseño bajo modelo C4, microservicios en FastAPI y Django, transacciones atómicas, multi-tenancy y despliegue contenedorizado con Docker."
+		title: "SRE, Capacidad & Backend Crítico",
+		desc: "Pipelines ETL concurrentes en Python, observabilidad y pruebas de carga (Locust/Playwright), arquitecturas bajo modelo C4 con FastAPI/Django y despliegues Zero-Downtime en Docker."
 	},
 	{
 		icon: FaShieldAlt,
 		title: "Ciberseguridad & Compliance",
-		desc: "Certificación Profesional Google Cybersecurity, gestión de riesgos ISO 27001, firma digital (Ley 19.799) y marcos regulatorios (Leyes 21.663 y 21.719)."
+		desc: "Certificación Profesional Google Cybersecurity y especialidad Nodo, gestión de riesgos ISO 27001, firma digital (Ley 19.799) y marcos regulatorios (Leyes 21.663 y 21.719)."
 	},
 	{
 		icon: FaRobot,
-		title: "Automatización Empresarial (RPA)",
-		desc: "Certificado Rocketbot N1, N2 y N3, Power Automate, web scraping con XPath dinámicos e integración con ERPs (SQL Server, Odoo)."
+		title: "Automatización Empresarial (RPA & IA)",
+		desc: "Certificado Rocketbot N1, N2 y N3, Transformación Digital con IA (150 hrs), Power Automate, OCR/visión computacional con Python e integración con ERPs."
 	},
 	{
 		icon: FaBrain,
-		title: "Inteligencia de Datos & ML",
-		desc: "Pipelines ETL con Pandas, modelos predictivos y visión computacional (tesis de grado con Kinect v2, MediaPipe y clasificación ML)."
+		title: "Ingeniería de Datos & Analítica Predictiva",
+		desc: "Modelamiento relacional en PostgreSQL, tableros ejecutivos en Streamlit, analítica con Pandas, proyección de demanda y visión computacional (tesis con Kinect v2 y ML)."
 	}
 ];
 function About() {
@@ -44958,7 +44958,7 @@ function About() {
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 					className: "section-sub",
-					children: "Ingeniería de software con foco en robustez arquitectónica, seguridad por diseño y automatización operativa"
+					children: "Ingeniería de software, SRE y datos con foco en observabilidad, seguridad por diseño y automatización operativa"
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 					className: "grid-2",
@@ -44977,9 +44977,9 @@ function About() {
 							children: [
 								"Soy ",
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("strong", { children: "Ingeniero Civil Informático" }),
-								" y Licenciado en Ciencias de la Ingeniería de la Universidad Finis Terrae. Mi trabajo se centra en el diseño de ",
-								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("strong", { children: "arquitecturas de software confiables" }),
-								", el desarrollo de servicios backend de alto rendimiento y la implementación de marcos rigurosos de ",
+								" y Licenciado en Ciencias de la Ingeniería de la Universidad Finis Terrae. Mi trabajo combina ",
+								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("strong", { children: "Ingeniería de Capacidad, SRE y Datos" }),
+								" con el diseño de arquitecturas de software confiables, backend de alto rendimiento y marcos rigurosos de ",
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("strong", { children: "ciberseguridad y cumplimiento normativo" }),
 								"."
 							]
@@ -44992,11 +44992,11 @@ function About() {
 								marginBottom: "1.25rem"
 							},
 							children: [
-								"Actualmente me desempeño como ",
-								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("strong", { children: "Consultor Senior de Arquitectura y Ciberseguridad para la Pontificia Universidad Católica de Chile" }),
-								" en el proyecto ",
-								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("em", { children: "VINCULOsync" }),
-								" (plataforma Legal-Tech adjudicada por la DAE con co-evaluación VRID), estructurando microservicios en FastAPI, firma digital institucional y gobernanza de datos bajo las Leyes 21.663 y 21.719."
+								"Actualmente me desempeño en ",
+								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("strong", { children: "Métrica Global" }),
+								" como ",
+								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("strong", { children: "Ingeniero de Gestión de Capacidad, SRE & Datos" }),
+								" para un cliente del rubro financiero-bancario de alcance regional en Latinoamérica, desarrollando pipelines ETL multi-fuente en Python, analítica predictiva en PostgreSQL/Streamlit, automatización documental con OCR e ingeniería de rendimiento y pruebas de carga."
 							]
 						}),
 						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
@@ -45007,11 +45007,19 @@ function About() {
 								marginBottom: "2rem"
 							},
 							children: [
-								"En mi trayectoria en el ",
+								"En paralelo, soy ",
+								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("strong", { children: "Consultor Senior de Arquitectura y Ciberseguridad para la Pontificia Universidad Católica de Chile" }),
+								" en",
+								" ",
+								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("em", { children: "VINCULOsync" }),
+								" (Legal-Tech adjudicado por DAE/VRID), y cuento con experiencia previa en el",
+								" ",
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("strong", { children: "Instituto de Seguridad del Trabajo (IST)" }),
-								" y consultoras como ",
-								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("strong", { children: "Seidor y Automatiza Tech" }),
-								", lideré desarrollos con Django transaccional, diagramación causal automatizada y soluciones RPA masivas en banca, salud y hotelería."
+								", ",
+								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("strong", { children: "Seidor" }),
+								" y ",
+								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("strong", { children: "Automatiza Tech" }),
+								" liderando soluciones backend con Django y automatización RPA a gran escala."
 							]
 						}),
 						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h3", {
@@ -45164,9 +45172,11 @@ function About() {
 var techLogos = {
 	"Python": "/images/logo_python.png",
 	"Django": "/images/logo_django.png",
-	"FastAPI": "",
+	"FastAPI": "/images/logo_apirest.png",
+	"Flask": "/images/logo_flask.png",
 	"React": "/images/logo_react.png",
 	"PostgreSQL": "/images/logo_postgres.png",
+	"MySQL": "/images/logo_mysql.png",
 	"Docker": "/images/logo_docker.png",
 	"Git": "/images/logo_git.png",
 	"SQL Server": "/images/logo_sqlserver.png",
@@ -45178,6 +45188,7 @@ var techLogos = {
 	"Pandas": "/images/logo_pandas.png"
 };
 var companyLogos = {
+	"Métrica Global": "/jobs/logo_metrica.png",
 	"Pontificia Universidad Católica de Chile": "/jobs/logo_ucatolica.png",
 	"Instituto de Seguridad del Trabajo (IST)": "/jobs/logo_ist.png",
 	"Automatiza Tech": "/jobs/logo_automatizatech.png",
@@ -45185,6 +45196,33 @@ var companyLogos = {
 	"Kabeli": "/jobs/logo_kabeli.png"
 };
 var experiences = [
+	{
+		id: 6,
+		title: "Ingeniero de Gestión de Capacidad, SRE & Datos",
+		company: "Métrica Global",
+		project: "Cliente del Rubro Financiero-Bancario — Alcance Regional LATAM",
+		period: "Ago 2026 - Presente",
+		location: "Santiago, Chile",
+		tasks: [
+			"Diseño, optimización y mantenimiento de pipelines ETL concurrentes en Python (Pandas, SQLAlchemy, ThreadPoolExecutor) integrando múltiples fuentes de observabilidad y monitoreo de infraestructura",
+			"Estandarización de procesos de ingesta de datos idempotentes y resilientes en PostgreSQL mediante normalización de registros, control transaccional por lotes y cobertura con pruebas unitarias",
+			"Evolución de portales analíticos y dashboards ejecutivos de capacidad en Streamlit y PostgreSQL para seguimiento de indicadores operativos, SLA y tendencias de consumo",
+			"Integración de analítica predictiva para proyección de demanda de recursos y detección temprana de riesgos de saturación en entornos de alta criticidad",
+			"Automatización de extracción documental masiva mediante Python, OCR y visión computacional (PyMuPDF, OpenCV, PyTesseract) para consolidar indicadores operativos en modelos relacionales",
+			"Análisis de pruebas de carga y rendimiento (Locust, Playwright y herramientas APM) para diagnóstico de cuellos de botella, mejoras de hasta -31% en tiempos P95 y reportería ejecutiva",
+			"Desarrollo de motores automatizados de reportería corporativa (Excel con openpyxl y documentación técnica estructurada en LaTeX) bajo estrictos estándares de seguridad y confidencialidad"
+		],
+		tech: [
+			"Python",
+			"PostgreSQL",
+			"Pandas",
+			"Streamlit",
+			"Docker",
+			"Locust",
+			"Playwright",
+			"Git"
+		]
+	},
 	{
 		id: 5,
 		title: "Consultor Senior de Arquitectura y Ciberseguridad",
@@ -45208,6 +45246,27 @@ var experiences = [
 			"PostgreSQL",
 			"Docker",
 			"Python",
+			"Git"
+		]
+	},
+	{
+		id: 7,
+		title: "Desarrollador Full-Stack & DevOps (Independiente)",
+		company: "Siyash Perfumería",
+		project: "Plataforma E-Commerce Híbrida B2C/B2B — siyash.cl",
+		period: "Ago 2026 - Nov 2026",
+		location: "Santiago, Chile",
+		tasks: [
+			"Desarrollo integral en Python (Flask), MySQL 8.0, Tailwind CSS y JavaScript, liderando la refactorización desde un monolito hacia una arquitectura modular basada en App Factory y Flask Blueprints",
+			"Implementación de backoffice administrativo con carga masiva por Excel, auto-clasificación de catálogo, gestión de inventario/márgenes y sincronización de precios contra tiendas externas",
+			"Optimización de consultas mediante materialización de catálogo/precios e índices compuestos para acelerar la tienda pública, sumando analítica dinámica de productos más vistos",
+			"Infraestructura de despliegue Zero-Downtime en VPS con Docker Swarm, Dokploy, Gunicorn y Traefik con políticas start-first, healthchecks y rollback automático"
+		],
+		tech: [
+			"Python",
+			"Flask",
+			"MySQL",
+			"Docker",
 			"Git"
 		]
 	},
@@ -45389,23 +45448,33 @@ function Experience() {
 									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 										style: {
 											display: "flex",
-											gap: "0.75rem",
-											alignItems: "flex-start"
+											gap: "0.85rem",
+											alignItems: "center",
+											flexWrap: "wrap"
 										},
-										children: [companyLogos[exp.company] && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", {
-											src: companyLogos[exp.company],
-											alt: exp.company,
+										children: [companyLogos[exp.company] && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
 											style: {
-												width: "40px",
-												height: "40px",
-												objectFit: "contain",
+												height: "44px",
+												maxWidth: "136px",
+												display: "flex",
+												alignItems: "center",
+												justifyContent: "center",
 												borderRadius: "8px",
-												background: "rgba(255,255,255,0.04)",
-												padding: "4px",
+												background: "rgba(255,255,255,0.05)",
+												padding: "6px 10px",
 												border: "1px solid var(--border)",
-												flexShrink: 0,
-												marginTop: "2px"
-											}
+												flexShrink: 0
+											},
+											children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", {
+												src: companyLogos[exp.company],
+												alt: exp.company,
+												style: {
+													maxHeight: "100%",
+													maxWidth: "100%",
+													width: "auto",
+													objectFit: "contain"
+												}
+											})
 										}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [
 											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h3", {
 												style: {
@@ -45623,19 +45692,20 @@ var projects = [
 	},
 	{
 		id: 102,
-		title: "Siyash Perfumería · E-Commerce & Retail",
+		title: "Siyash Perfumería · E-Commerce Híbrido B2C/B2B",
 		url: "https://siyash.cl",
 		image: "/projects/siyash_preview.png",
 		badge: "● Live en Producción",
 		isLive: true,
-		categories: ["En Producción (Live)"],
-		description: "Plataforma web comercial y catálogo mayorista/detalle para importadora directa de perfumería exclusiva en Chile. Arquitectura frontend optimizada con Tailwind CSS, animaciones fluidas (GSAP / Lenis), catálogo dinámico de fragancias y flujo de conversión comercial automatizado.",
+		categories: ["En Producción (Live)", "Arquitectura & Backend"],
+		description: "Plataforma e-commerce B2C/B2B con tienda pública y backoffice administrativo construida en Python (Flask Blueprints), MySQL 8.0 y Tailwind CSS. Incluye carga masiva Excel, sincronización de catálogos, materialización de precios para baja latencia y despliegue Zero-Downtime con Docker Swarm, Gunicorn y Traefik.",
 		tags: [
-			"E-Commerce",
-			"Tailwind CSS",
-			"GSAP / Lenis",
-			"Catálogo Digital",
-			"Chile"
+			"Python / Flask",
+			"MySQL 8.0",
+			"Docker Swarm",
+			"Traefik",
+			"Zero-Downtime",
+			"Tailwind CSS"
 		]
 	},
 	{
@@ -46079,7 +46149,8 @@ var instLogos = {
 	"Manpower": "/education/logo_manpower.png",
 	"Conecta Empleo": "/education/logo_conectaempleo.png",
 	"Cisco Networking Academy": "/images/introduction-to-cybersecurity.png",
-	"Google": "/education/logo_google.svg"
+	"Google": "/education/logo_google.svg",
+	"Nodo · Desafío Latam": "/education/logo_nodo.svg"
 };
 var education = [
 	{
@@ -46106,20 +46177,36 @@ var education = [
 	},
 	{
 		id: 4,
+		degree: "Certificado Profesional Google Project Management",
+		institution: "Google",
+		year: "2026",
+		status: "En Progreso",
+		url: "https://www.coursera.org/specializations/google-project-management"
+	},
+	{
+		id: 5,
+		degree: "Transformación Digital con IA y Automatización (150 hrs)",
+		institution: "Nodo · Desafío Latam",
+		year: "2026",
+		status: "Completado",
+		url: "/certificates/certificados_nodo/nodo-transformacion-digital-ia-automatizacion-2026.png"
+	},
+	{
+		id: 6,
 		degree: "Desarrollador Fullstack",
 		institution: "Coder House",
 		year: "",
 		status: "En Progreso"
 	},
 	{
-		id: 5,
+		id: 7,
 		degree: "Diplomado en Desarrollo Web",
 		institution: "Inst. Profesional AIEP",
 		year: "2023",
 		status: "Completado"
 	},
 	{
-		id: 6,
+		id: 8,
 		degree: "Liderazgo y Emprendimiento",
 		institution: "Universidad Mayor",
 		year: "2020",
@@ -46130,7 +46217,8 @@ var filterCategories = [
 	"Todas",
 	"Ciberseguridad",
 	"Google",
-	"RPA & Automatización",
+	"Nodo",
+	"IA, RPA & Automatización",
 	"Desarrollo Web",
 	"Gestión & Datos"
 ];
@@ -46202,7 +46290,11 @@ var certifications = [
 		title: "Accelerate Your Job Search with AI",
 		institution: "Google",
 		url: "/certificates/certificados_google/Coursera accelerate your job search with AI.pdf",
-		categories: ["Google", "Gestión & Datos"],
+		categories: [
+			"Google",
+			"IA, RPA & Automatización",
+			"Gestión & Datos"
+		],
 		date: "Oct 2026"
 	},
 	{
@@ -46211,6 +46303,38 @@ var certifications = [
 		url: "/certificates/certificados_google/Coursera foundations of Project Management.pdf",
 		categories: ["Google", "Gestión & Datos"],
 		date: "Oct 2026"
+	},
+	{
+		title: "Project Initiation: Starting a Successful Project",
+		institution: "Google",
+		url: "/certificates/certificados_google/Coursera project initiation starting a successful project.pdf",
+		categories: ["Google", "Gestión & Datos"],
+		date: "Nov 2026"
+	},
+	{
+		title: "Project Planning: Putting It All Together",
+		institution: "Google",
+		url: "/certificates/certificados_google/Coursera project planning putting it all together.pdf",
+		categories: ["Google", "Gestión & Datos"],
+		date: "Nov 2026"
+	},
+	{
+		title: "Especialidad Ciberseguridad (36 hrs)",
+		institution: "Nodo · Desafío Latam",
+		url: "/certificates/certificados_nodo/nodo-especialidad-ciberseguridad-2026.png",
+		categories: ["Ciberseguridad", "Nodo"],
+		date: "Nov 2026"
+	},
+	{
+		title: "Transformación Digital con IA y Automatización (150 hrs)",
+		institution: "Nodo · Desafío Latam",
+		url: "/certificates/certificados_nodo/nodo-transformacion-digital-ia-automatizacion-2026.png",
+		categories: [
+			"IA, RPA & Automatización",
+			"Nodo",
+			"Gestión & Datos"
+		],
+		date: "Sep 2026"
 	},
 	{
 		title: "Introduction to Cybersecurity",
@@ -46230,21 +46354,21 @@ var certifications = [
 		title: "Rocketbot Framework N1",
 		institution: "RocketBot",
 		url: "https://certificate.rocketbot.co/badges/25e6b377-0555-a869-e4d4-b2c3c6844ad3",
-		categories: ["RPA & Automatización"],
+		categories: ["IA, RPA & Automatización"],
 		date: ""
 	},
 	{
 		title: "Rocketbot Framework N2",
 		institution: "RocketBot",
 		url: "https://certificate.rocketbot.co/badges/3f02ca03-c200-7422-dd10-09d91bc2ebd6",
-		categories: ["RPA & Automatización"],
+		categories: ["IA, RPA & Automatización"],
 		date: ""
 	},
 	{
 		title: "Rocketbot Framework N3",
 		institution: "RocketBot",
 		url: "https://certificate.rocketbot.co/badges/0c5eddad-2418-4e7e-6a25-d502e992ce58",
-		categories: ["RPA & Automatización"],
+		categories: ["IA, RPA & Automatización"],
 		date: ""
 	},
 	{
@@ -46462,7 +46586,7 @@ function Education() {
 									}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
 										className: "badge",
 										style: { fontSize: "0.6rem" },
-										children: isClickable ? "Completado ↗" : edu.status
+										children: isClickable ? `${edu.status} ↗` : edu.status
 									})]
 								})
 							]
