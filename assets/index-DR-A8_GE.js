@@ -44584,7 +44584,7 @@ function Hero() {
 							className: "hero-badge-wrapper",
 							children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
 								className: "hero-status-pill",
-								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "status-dot-pulse" }), "Ingeniero Civil Informático · SRE, Datos, Arquitectura & Ciberseguridad"]
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "status-dot-pulse" }), "Ingeniero Civil Informático · Consultor Senior RPA, Software, SRE & Ciberseguridad"]
 							})
 						}),
 						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("h1", {
@@ -44596,7 +44596,7 @@ function Hero() {
 						}),
 						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", {
 							className: "hero-tagline",
-							children: "Gestión de Capacidad, SRE & Datos, Arquitectura de Software y Ciberseguridad"
+							children: "Consultoría Senior RPA, Desarrollo de Software, SRE & Datos y Ciberseguridad"
 						}),
 						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 							className: "hero-sub",
@@ -44699,7 +44699,7 @@ function Hero() {
 									children: [
 										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
 											className: "metric-num",
-											children: "29+"
+											children: "30+"
 										}),
 										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
 											className: "metric-label",
@@ -44707,7 +44707,7 @@ function Hero() {
 										}),
 										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
 											className: "metric-detail",
-											children: "Google, Nodo, Cisco, Rocketbot"
+											children: "Google, Nodo, Talento Digital, Cisco"
 										})
 									]
 								}),
@@ -44995,8 +44995,8 @@ function About() {
 								"Actualmente me desempeño en ",
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("strong", { children: "Métrica Global" }),
 								" como ",
-								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("strong", { children: "Ingeniero de Gestión de Capacidad, SRE & Datos" }),
-								" para un cliente del rubro financiero-bancario de alcance regional en Latinoamérica, desarrollando pipelines ETL multi-fuente en Python, analítica predictiva en PostgreSQL/Streamlit, automatización documental con OCR e ingeniería de rendimiento y pruebas de carga."
+								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("strong", { children: "Consultor Senior RPA" }),
+								" para un cliente del rubro financiero-bancario de alcance regional en Latinoamérica, abarcando desarrollo de software, automatización avanzada (Python/OCR), pipelines ETL multi-fuente, analítica predictiva en PostgreSQL/Streamlit, gestión de capacidad/SRE e ingeniería de rendimiento y pruebas de carga."
 							]
 						}),
 						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
@@ -45198,9 +45198,9 @@ var companyLogos = {
 var experiences = [
 	{
 		id: 6,
-		title: "Ingeniero de Gestión de Capacidad, SRE & Datos",
+		title: "Consultor Senior RPA",
 		company: "Métrica Global",
-		project: "Cliente del Rubro Financiero-Bancario — Alcance Regional LATAM",
+		project: "Cliente del Rubro Financiero-Bancario — Desarrollo de Software, Automatización, SRE & Datos (LATAM)",
 		period: "Ago 2026 - Presente",
 		location: "Santiago, Chile",
 		tasks: [
@@ -46150,7 +46150,8 @@ var instLogos = {
 	"Conecta Empleo": "/education/logo_conectaempleo.png",
 	"Cisco Networking Academy": "/images/introduction-to-cybersecurity.png",
 	"Google": "/education/logo_google.svg",
-	"Nodo · Desafío Latam": "/education/logo_nodo.svg"
+	"Nodo · Desafío Latam": "/education/logo_nodo.svg",
+	"Talento Digital para Chile": "/education/logo_talento_digital.png"
 };
 var education = [
 	{
@@ -46190,6 +46191,14 @@ var education = [
 		year: "2026",
 		status: "Completado",
 		url: "/certificates/certificados_nodo/nodo-transformacion-digital-ia-automatizacion-2026.png"
+	},
+	{
+		id: 9,
+		degree: "Bootcamp Full Stack JavaScript Trainee",
+		institution: "Talento Digital para Chile",
+		year: "2026",
+		status: "Completado",
+		url: "https://www.acreditta.com/credential/1ce28e9f-6be9-41e5-a19a-316d2edbb763"
 	},
 	{
 		id: 6,
@@ -46370,6 +46379,13 @@ var certifications = [
 		url: "https://certificate.rocketbot.co/badges/0c5eddad-2418-4e7e-6a25-d502e992ce58",
 		categories: ["IA, RPA & Automatización"],
 		date: ""
+	},
+	{
+		title: "Bootcamp Desarrollo de Aplicaciones Full Stack JavaScript Trainee",
+		institution: "Talento Digital para Chile",
+		url: "https://www.acreditta.com/credential/1ce28e9f-6be9-41e5-a19a-316d2edbb763",
+		categories: ["Desarrollo Web"],
+		date: "Nov 2026"
 	},
 	{
 		title: "React JS",
